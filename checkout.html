@@ -1,0 +1,715 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Completa los datos de contacto y entrega de tu pedido de Maison Éloi. Checkout académico de demostración, sin procesamiento de pagos."
+    />
+    <meta name="theme-color" content="#f7f5f0" />
+    <title>Finalizar compra | Maison Éloi</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="min-h-screen bg-[#f7f5f0] font-sans text-[#252722] antialiased">
+    <header class="border-b border-[#e7e3da] bg-[#f7f5f0]">
+      <nav
+        aria-label="Navegación principal"
+        class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-6 gap-y-4 px-5 py-5 sm:px-8 lg:px-12"
+      >
+        <a
+          href="index.html"
+          class="text-xl font-semibold tracking-[0.2em]"
+          aria-label="Maison Éloi, inicio"
+          >MAISON ÉLOI</a
+        >
+        <form
+          action="catalogo.html"
+          role="search"
+          class="order-3 flex w-full items-center border-b border-[#bcb9ae] py-2 sm:order-none sm:mx-auto sm:w-64"
+        >
+          <label for="site-search" class="sr-only">Buscar en la tienda</label>
+          <input
+            id="site-search"
+            name="q"
+            type="search"
+            placeholder="Buscar prendas…"
+            class="min-w-0 flex-1 bg-transparent text-sm outline-none placeholder:text-[#77776f]"
+          />
+          <button type="submit" aria-label="Buscar" class="px-2 text-lg">
+            ⌕
+          </button>
+        </form>
+        <div class="flex items-center gap-5 text-sm">
+          <a
+            href="index.html"
+            class="hidden transition hover:text-[#77776f] sm:inline"
+            >Inicio</a
+          >
+          <a href="catalogo.html" class="transition hover:text-[#77776f]"
+            >Catálogo</a
+          >
+          <a
+            href="producto.html"
+            class="hidden transition hover:text-[#77776f] md:inline"
+            >Producto</a
+          >
+          <a
+            href="index.html#cuenta"
+            class="hidden transition hover:text-[#77776f] sm:inline"
+            >Mi cuenta</a
+          >
+          <a
+            href="carrito.html"
+            aria-label="Volver al carrito, 3 productos"
+            class="border-b border-[#252722] pb-1"
+            >Bolsa (3)</a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <main class="mx-auto max-w-7xl px-5 py-10 sm:px-8 sm:py-14 lg:px-12">
+      <div class="mb-8 border-b border-[#dedbd2] pb-7">
+        <p class="mb-3 text-xs uppercase tracking-[0.22em] text-[#77776f]">
+          Maison Éloi · Pedido en curso
+        </p>
+        <h1 class="text-3xl font-light tracking-tight sm:text-4xl">
+          Finalizar compra
+        </h1>
+      </div>
+
+      <nav aria-label="Pasos de compra" class="mb-10">
+        <ol class="grid grid-cols-1 gap-3 sm:grid-cols-3 sm:gap-4">
+          <li
+            aria-current="step"
+            class="flex items-center gap-3 border border-[#252722] bg-[#252722] px-4 py-4 text-white"
+          >
+            <span
+              class="flex size-8 shrink-0 items-center justify-center rounded-full border border-white text-sm"
+              >1</span
+            >
+            <span
+              ><span
+                class="block text-[10px] uppercase tracking-[0.16em] text-white/70"
+                >Paso actual</span
+              ><span class="text-sm font-medium">Datos personales</span></span
+            >
+          </li>
+          <li
+            class="flex items-center gap-3 border border-[#dedbd2] px-4 py-4 text-[#77776f]"
+          >
+            <span
+              class="flex size-8 shrink-0 items-center justify-center rounded-full border border-[#c9c6bc] text-sm"
+              >2</span
+            >
+            <span
+              ><span class="block text-[10px] uppercase tracking-[0.16em]"
+                >Siguiente</span
+              ><span class="text-sm font-medium"
+                >Dirección de entrega</span
+              ></span
+            >
+          </li>
+          <li
+            class="flex items-center gap-3 border border-[#dedbd2] px-4 py-4 text-[#77776f]"
+          >
+            <span
+              class="flex size-8 shrink-0 items-center justify-center rounded-full border border-[#c9c6bc] text-sm"
+              >3</span
+            >
+            <span
+              ><span class="block text-[10px] uppercase tracking-[0.16em]"
+                >Siguiente</span
+              ><span class="text-sm font-medium">Pago con tarjeta</span></span
+            >
+          </li>
+        </ol>
+        <p class="mt-3 text-xs text-[#77776f]">
+          Los tres pasos se muestran en esta página; este prototipo no cambia de
+          paso ni envía el formulario.
+        </p>
+      </nav>
+
+      <div
+        class="grid grid-cols-1 items-start gap-10 lg:grid-cols-[minmax(0,1fr)_340px] lg:gap-16"
+      >
+        <form
+          autocomplete="on"
+          class="min-w-0 space-y-8"
+          aria-label="Formulario de checkout de demostración"
+        >
+          <section
+            id="personal"
+            aria-labelledby="personal-heading"
+            class="border border-[#dedbd2] bg-[#fbfaf7] p-5 sm:p-7"
+          >
+            <div
+              class="mb-6 flex items-start gap-4 border-b border-[#e7e3da] pb-5"
+            >
+              <span
+                class="flex size-9 shrink-0 items-center justify-center rounded-full bg-[#252722] text-sm text-white"
+                >1</span
+              >
+              <div>
+                <h2 id="personal-heading" class="text-xl font-medium">
+                  Datos personales
+                </h2>
+                <p class="mt-1 text-sm text-[#77776f]">
+                  ¿A quién debemos mantener al tanto del pedido?
+                </p>
+              </div>
+            </div>
+            <fieldset>
+              <legend class="sr-only">Datos personales</legend>
+              <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                <div>
+                  <label for="given-name" class="mb-2 block text-sm"
+                    >Nombre
+                    <span aria-hidden="true" class="text-[#8b483c]"
+                      >*</span
+                    ></label
+                  ><input
+                    id="given-name"
+                    name="given-name"
+                    type="text"
+                    autocomplete="given-name"
+                    required
+                    aria-required="true"
+                    class="min-h-12 w-full border border-[#c9c6bc] bg-transparent px-3 py-3 text-base outline-none focus-visible:border-[#252722] focus-visible:ring-2 focus-visible:ring-[#252722]/20"
+                  />
+                </div>
+                <div>
+                  <label for="family-name" class="mb-2 block text-sm"
+                    >Apellidos
+                    <span aria-hidden="true" class="text-[#8b483c]"
+                      >*</span
+                    ></label
+                  ><input
+                    id="family-name"
+                    name="family-name"
+                    type="text"
+                    autocomplete="family-name"
+                    required
+                    aria-required="true"
+                    class="min-h-12 w-full border border-[#c9c6bc] bg-transparent px-3 py-3 text-base outline-none focus-visible:border-[#252722] focus-visible:ring-2 focus-visible:ring-[#252722]/20"
+                  />
+                </div>
+                <div>
+                  <label for="email" class="mb-2 block text-sm"
+                    >Correo electrónico
+                    <span aria-hidden="true" class="text-[#8b483c]"
+                      >*</span
+                    ></label
+                  ><input
+                    id="email"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    inputmode="email"
+                    required
+                    aria-required="true"
+                    class="min-h-12 w-full border border-[#c9c6bc] bg-transparent px-3 py-3 text-base outline-none focus-visible:border-[#252722] focus-visible:ring-2 focus-visible:ring-[#252722]/20"
+                  />
+                </div>
+                <div>
+                  <label for="phone" class="mb-2 block text-sm"
+                    >Teléfono
+                    <span aria-hidden="true" class="text-[#8b483c]"
+                      >*</span
+                    ></label
+                  ><input
+                    id="phone"
+                    name="phone"
+                    type="tel"
+                    autocomplete="tel"
+                    inputmode="tel"
+                    required
+                    aria-required="true"
+                    class="min-h-12 w-full border border-[#c9c6bc] bg-transparent px-3 py-3 text-base outline-none focus-visible:border-[#252722] focus-visible:ring-2 focus-visible:ring-[#252722]/20"
+                  />
+                </div>
+              </div>
+            </fieldset>
+            <p class="mt-4 text-xs text-[#77776f]">
+              <span class="text-[#8b483c]">*</span> Campo obligatorio.
+            </p>
+            <div class="mt-6 flex justify-end">
+              <a
+                href="#delivery"
+                class="inline-flex min-h-12 items-center justify-center bg-[#252722] px-6 py-3 text-sm font-medium text-white transition hover:bg-[#42443d] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#252722]"
+                >Continuar al paso 2 ↓</a
+              >
+            </div>
+          </section>
+
+          <section
+            id="delivery"
+            aria-labelledby="delivery-heading"
+            class="border border-[#dedbd2] bg-[#fbfaf7] p-5 sm:p-7"
+          >
+            <div
+              class="mb-6 flex items-start gap-4 border-b border-[#e7e3da] pb-5"
+            >
+              <span
+                class="flex size-9 shrink-0 items-center justify-center rounded-full border border-[#c9c6bc] text-sm"
+                >2</span
+              >
+              <div>
+                <h2 id="delivery-heading" class="text-xl font-medium">
+                  Dirección de entrega
+                </h2>
+                <p class="mt-1 text-sm text-[#77776f]">
+                  Indica dónde quieres recibir tu pedido.
+                </p>
+              </div>
+            </div>
+            <fieldset>
+              <legend class="sr-only">Dirección de entrega</legend>
+              <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                <div class="sm:col-span-2">
+                  <label for="country" class="mb-2 block text-sm"
+                    >País
+                    <span aria-hidden="true" class="text-[#8b483c]"
+                      >*</span
+                    ></label
+                  ><select
+                    id="country"
+                    name="country"
+                    autocomplete="country-name"
+                    required
+                    aria-required="true"
+                    class="min-h-12 w-full border border-[#c9c6bc] bg-[#fbfaf7] px-3 py-3 text-base outline-none focus-visible:border-[#252722] focus-visible:ring-2 focus-visible:ring-[#252722]/20"
+                  >
+                    <option value="" selected disabled>
+                      Selecciona un país
+                    </option>
+                    <option value="ES">España</option>
+                    <option value="FR">Francia</option>
+                    <option value="PT">Portugal</option>
+                    <option value="IT">Italia</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="address-line1" class="mb-2 block text-sm"
+                    >Dirección
+                    <span aria-hidden="true" class="text-[#8b483c]"
+                      >*</span
+                    ></label
+                  ><input
+                    id="address-line1"
+                    name="address-line1"
+                    type="text"
+                    autocomplete="address-line1"
+                    required
+                    aria-required="true"
+                    class="min-h-12 w-full border border-[#c9c6bc] bg-transparent px-3 py-3 text-base outline-none focus-visible:border-[#252722] focus-visible:ring-2 focus-visible:ring-[#252722]/20"
+                  />
+                </div>
+                <div>
+                  <label for="street-number" class="mb-2 block text-sm"
+                    >Número
+                    <span aria-hidden="true" class="text-[#8b483c]"
+                      >*</span
+                    ></label
+                  ><input
+                    id="street-number"
+                    name="street-number"
+                    type="text"
+                    autocomplete="off"
+                    required
+                    aria-required="true"
+                    class="min-h-12 w-full border border-[#c9c6bc] bg-transparent px-3 py-3 text-base outline-none focus-visible:border-[#252722] focus-visible:ring-2 focus-visible:ring-[#252722]/20"
+                  />
+                </div>
+                <div>
+                  <label for="address-line2" class="mb-2 block text-sm"
+                    >Piso o apartamento
+                    <span class="text-[#77776f]">(opcional)</span></label
+                  ><input
+                    id="address-line2"
+                    name="address-line2"
+                    type="text"
+                    autocomplete="address-line2"
+                    class="min-h-12 w-full border border-[#c9c6bc] bg-transparent px-3 py-3 text-base outline-none focus-visible:border-[#252722] focus-visible:ring-2 focus-visible:ring-[#252722]/20"
+                  />
+                </div>
+                <div>
+                  <label for="postal-code" class="mb-2 block text-sm"
+                    >Código postal
+                    <span aria-hidden="true" class="text-[#8b483c]"
+                      >*</span
+                    ></label
+                  ><input
+                    id="postal-code"
+                    name="postal-code"
+                    type="text"
+                    autocomplete="postal-code"
+                    inputmode="numeric"
+                    required
+                    aria-required="true"
+                    class="min-h-12 w-full border border-[#c9c6bc] bg-transparent px-3 py-3 text-base outline-none focus-visible:border-[#252722] focus-visible:ring-2 focus-visible:ring-[#252722]/20"
+                  />
+                </div>
+                <div>
+                  <label for="city" class="mb-2 block text-sm"
+                    >Ciudad
+                    <span aria-hidden="true" class="text-[#8b483c]"
+                      >*</span
+                    ></label
+                  ><input
+                    id="city"
+                    name="city"
+                    type="text"
+                    autocomplete="address-level2"
+                    required
+                    aria-required="true"
+                    class="min-h-12 w-full border border-[#c9c6bc] bg-transparent px-3 py-3 text-base outline-none focus-visible:border-[#252722] focus-visible:ring-2 focus-visible:ring-[#252722]/20"
+                  />
+                </div>
+                <div>
+                  <label for="region" class="mb-2 block text-sm"
+                    >Provincia o región
+                    <span aria-hidden="true" class="text-[#8b483c]"
+                      >*</span
+                    ></label
+                  ><input
+                    id="region"
+                    name="region"
+                    type="text"
+                    autocomplete="address-level1"
+                    required
+                    aria-required="true"
+                    class="min-h-12 w-full border border-[#c9c6bc] bg-transparent px-3 py-3 text-base outline-none focus-visible:border-[#252722] focus-visible:ring-2 focus-visible:ring-[#252722]/20"
+                  />
+                </div>
+              </div>
+            </fieldset>
+            <p class="mt-4 text-xs text-[#77776f]">
+              <span class="text-[#8b483c]">*</span> Campo obligatorio; el piso o
+              apartamento es opcional.
+            </p>
+            <div class="mt-6 flex flex-wrap justify-between gap-3">
+              <a
+                href="#personal"
+                class="inline-flex min-h-12 items-center justify-center border border-[#c9c6bc] px-5 py-3 text-sm transition hover:border-[#252722] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#252722]"
+                >↑ Volver al paso 1</a
+              ><a
+                href="#payment"
+                class="inline-flex min-h-12 items-center justify-center bg-[#252722] px-6 py-3 text-sm font-medium text-white transition hover:bg-[#42443d] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#252722]"
+                >Continuar al paso 3 ↓</a
+              >
+            </div>
+          </section>
+
+          <section
+            id="payment"
+            aria-labelledby="payment-heading"
+            class="border border-[#dedbd2] bg-[#fbfaf7] p-5 sm:p-7"
+          >
+            <div
+              class="mb-6 flex items-start gap-4 border-b border-[#e7e3da] pb-5"
+            >
+              <span
+                class="flex size-9 shrink-0 items-center justify-center rounded-full border border-[#c9c6bc] text-sm"
+                >3</span
+              >
+              <div>
+                <h2 id="payment-heading" class="text-xl font-medium">
+                  Pago con tarjeta
+                </h2>
+                <p class="mt-1 text-sm text-[#77776f]">
+                  Datos de muestra; no introduzcas información real.
+                </p>
+              </div>
+            </div>
+            <p
+              role="note"
+              class="mb-6 border border-[#e4d7c4] bg-[#f6f0e7] p-4 text-sm leading-6 text-[#594b3c]"
+            >
+              Prototipo académico: el pago no es real. No introduzcas números de
+              tarjeta, fechas ni códigos bancarios reales. Estos datos no se
+              almacenan ni se envían a una pasarela.
+            </p>
+            <fieldset>
+              <legend class="sr-only">
+                Datos ficticios de tarjeta para demostración
+              </legend>
+              <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                <div class="sm:col-span-2">
+                  <label for="cardholder" class="mb-2 block text-sm"
+                    >Nombre del titular
+                    <span aria-hidden="true" class="text-[#8b483c]"
+                      >*</span
+                    ></label
+                  ><input
+                    id="cardholder"
+                    name="cardholder"
+                    type="text"
+                    autocomplete="off"
+                    placeholder="EJEMPLO: ALEX MARTIN"
+                    required
+                    aria-required="true"
+                    class="min-h-12 w-full border border-[#c9c6bc] bg-transparent px-3 py-3 text-base outline-none placeholder:text-[#aaa79d] focus-visible:border-[#252722] focus-visible:ring-2 focus-visible:ring-[#252722]/20"
+                  />
+                </div>
+                <div class="sm:col-span-2">
+                  <label for="card-number" class="mb-2 block text-sm"
+                    >Número de tarjeta ficticio
+                    <span aria-hidden="true" class="text-[#8b483c]"
+                      >*</span
+                    ></label
+                  ><input
+                    id="card-number"
+                    name="card-number"
+                    type="text"
+                    inputmode="numeric"
+                    autocomplete="off"
+                    placeholder="0000 0000 0000 0000 · solo ejemplo"
+                    pattern="[0-9 ]{13,23}"
+                    maxlength="23"
+                    required
+                    aria-required="true"
+                    aria-describedby="card-number-help"
+                    class="min-h-12 w-full border border-[#c9c6bc] bg-transparent px-3 py-3 text-base outline-none placeholder:text-[#aaa79d] focus-visible:border-[#252722] focus-visible:ring-2 focus-visible:ring-[#252722]/20"
+                  />
+                  <p id="card-number-help" class="mt-2 text-xs text-[#77776f]">
+                    Marcador de ejemplo únicamente. No uses un número válido o
+                    real.
+                  </p>
+                </div>
+                <div>
+                  <label for="expiry" class="mb-2 block text-sm"
+                    >Fecha de caducidad ficticia
+                    <span aria-hidden="true" class="text-[#8b483c]"
+                      >*</span
+                    ></label
+                  ><input
+                    id="expiry"
+                    name="expiry"
+                    type="text"
+                    inputmode="numeric"
+                    autocomplete="off"
+                    placeholder="MM/AA"
+                    pattern="(0[1-9]|1[0-2])/[0-9]{2}"
+                    maxlength="5"
+                    required
+                    aria-required="true"
+                    aria-describedby="expiry-help"
+                    class="min-h-12 w-full border border-[#c9c6bc] bg-transparent px-3 py-3 text-base outline-none placeholder:text-[#aaa79d] focus-visible:border-[#252722] focus-visible:ring-2 focus-visible:ring-[#252722]/20"
+                  />
+                  <p id="expiry-help" class="mt-2 text-xs text-[#77776f]">
+                    Formato de muestra: MM/AA.
+                  </p>
+                </div>
+                <div>
+                  <label for="security-code" class="mb-2 block text-sm"
+                    >CVV/CVC ficticio
+                    <span aria-hidden="true" class="text-[#8b483c]"
+                      >*</span
+                    ></label
+                  ><input
+                    id="security-code"
+                    name="security-code"
+                    type="text"
+                    inputmode="numeric"
+                    autocomplete="off"
+                    placeholder="000"
+                    pattern="[0-9]{3,4}"
+                    maxlength="4"
+                    required
+                    aria-required="true"
+                    aria-describedby="security-code-help"
+                    class="min-h-12 w-full border border-[#c9c6bc] bg-transparent px-3 py-3 text-base outline-none placeholder:text-[#aaa79d] focus-visible:border-[#252722] focus-visible:ring-2 focus-visible:ring-[#252722]/20"
+                  />
+                  <p
+                    id="security-code-help"
+                    class="mt-2 text-xs text-[#77776f]"
+                  >
+                    Código ficticio de 3 o 4 dígitos.
+                  </p>
+                </div>
+              </div>
+            </fieldset>
+            <p class="mt-6 flex items-center gap-2 text-sm text-[#66665f]">
+              <span aria-hidden="true">♧</span> Demostración: pago no conectado
+              ni procesado.
+            </p>
+            <div class="mt-6 flex flex-wrap justify-between gap-3">
+              <a
+                href="#delivery"
+                class="inline-flex min-h-12 items-center justify-center border border-[#c9c6bc] px-5 py-3 text-sm transition hover:border-[#252722] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#252722]"
+                >↑ Volver al paso 2</a
+              ><button
+                type="button"
+                aria-describedby="confirm-note"
+                class="inline-flex min-h-12 cursor-not-allowed items-center justify-center bg-[#77776f] px-6 py-3 text-sm font-medium text-white"
+                title="Acción desactivada en este prototipo"
+              >
+                Confirmar pedido
+              </button>
+            </div>
+            <p id="confirm-note" class="mt-3 text-right text-xs text-[#77776f]">
+              Botón demostrativo: no confirma ni envía el pedido.
+            </p>
+          </section>
+        </form>
+
+        <aside
+          aria-labelledby="summary-heading"
+          class="border border-[#dedbd2] bg-[#fbfaf7] p-6 sm:p-8 lg:sticky lg:top-6"
+        >
+          <h2 id="summary-heading" class="text-xl font-medium">
+            Resumen del pedido
+          </h2>
+          <p class="mt-2 text-sm text-[#77776f]">
+            3 artículos · Importes en euros (€)
+          </p>
+          <ul class="mt-6 divide-y divide-[#e7e3da] text-sm">
+            <li class="flex justify-between gap-4 py-4">
+              <span
+                ><span class="block font-medium">Gabardina Saint-Germain</span
+                ><span class="mt-1 block text-[#77776f]"
+                  >Talla M · 1 × 80,00 €</span
+                ></span
+              ><span class="shrink-0">80,00 €</span>
+            </li>
+            <li class="flex justify-between gap-4 py-4">
+              <span
+                ><span class="block font-medium">Camisa en popelina Rivoli</span
+                ><span class="mt-1 block text-[#77776f]"
+                  >Talla S · 1 × 120,00 €</span
+                ></span
+              ><span class="shrink-0">120,00 €</span>
+            </li>
+            <li class="flex justify-between gap-4 py-4">
+              <span
+                ><span class="block font-medium">Pantalón recto Marais</span
+                ><span class="mt-1 block text-[#77776f]"
+                  >Talla 40 · 2 × 50,00 €</span
+                ></span
+              ><span class="shrink-0">100,00 €</span>
+            </li>
+          </ul>
+          <dl class="mt-3 space-y-4 border-t border-[#dedbd2] pt-5 text-sm">
+            <div class="flex justify-between gap-4">
+              <dt>Subtotal (sin IVA)</dt>
+              <dd>300,00 €</dd>
+            </div>
+            <div class="flex justify-between gap-4">
+              <dt>IVA (20 %)</dt>
+              <dd>60,00 €</dd>
+            </div>
+            <div
+              class="flex justify-between gap-4 border-t border-[#dedbd2] pt-5 text-base font-semibold"
+            >
+              <dt>Total (IVA incluido)</dt>
+              <dd>360,00 €</dd>
+            </div>
+          </dl>
+          <a
+            href="carrito.html"
+            class="mt-6 inline-block text-sm underline underline-offset-4"
+            >← Volver al carrito</a
+          >
+          <p class="mt-5 text-xs leading-5 text-[#77776f]">
+            Importes de ejemplo basados en el carrito. IVA francés (20 %)
+            desglosado.
+          </p>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="mt-16 border-t border-[#dedbd2] bg-[#efede7]">
+      <div
+        class="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-5 py-12 sm:grid-cols-2 sm:px-8 lg:grid-cols-4 lg:px-12"
+      >
+        <div>
+          <a href="index.html" class="text-lg font-semibold tracking-[0.18em]"
+            >MAISON ÉLOI</a
+          >
+          <p class="mt-3 max-w-xs text-sm leading-6 text-[#66665f]">
+            Una mirada contemporánea al vestir francés. Diseñado con calma,
+            pensado para durar.
+          </p>
+        </div>
+        <section aria-labelledby="footer-categories">
+          <h2 id="footer-categories" class="text-sm font-semibold">
+            Categorías
+          </h2>
+          <ul class="mt-4 space-y-3 text-sm text-[#66665f]">
+            <li>
+              <a
+                class="hover:text-[#252722]"
+                href="catalogo.html?categoria=calzado"
+                >Calzado</a
+              >
+            </li>
+            <li>
+              <a
+                class="hover:text-[#252722]"
+                href="catalogo.html?categoria=camisas"
+                >Camisas</a
+              >
+            </li>
+            <li>
+              <a
+                class="hover:text-[#252722]"
+                href="catalogo.html?categoria=pantalones"
+                >Pantalones</a
+              >
+            </li>
+            <li>
+              <a
+                class="hover:text-[#252722]"
+                href="catalogo.html?categoria=accesorios"
+                >Accesorios</a
+              >
+            </li>
+          </ul>
+        </section>
+        <section aria-labelledby="footer-legal">
+          <h2 id="footer-legal" class="text-sm font-semibold">Legal</h2>
+          <ul class="mt-4 space-y-3 text-sm text-[#66665f]">
+            <li>
+              <a class="hover:text-[#252722]" href="index.html#terminos"
+                >Términos y condiciones</a
+              >
+            </li>
+            <li>
+              <a class="hover:text-[#252722]" href="index.html#privacidad"
+                >Política de privacidad</a
+              >
+            </li>
+            <li>
+              <a class="hover:text-[#252722]" href="index.html#marca"
+                >Sobre la marca</a
+              >
+            </li>
+          </ul>
+        </section>
+        <section aria-labelledby="footer-contact">
+          <h2 id="footer-contact" class="text-sm font-semibold">Contacto</h2>
+          <address
+            class="mt-4 space-y-3 text-sm not-italic leading-6 text-[#66665f]"
+          >
+            <p>
+              <a
+                class="hover:text-[#252722]"
+                href="mailto:bonjour@maisoneloi.fr"
+                >bonjour@maisoneloi.fr</a
+              >
+            </p>
+            <p>París, Francia</p>
+            <p>Lunes a viernes · 9:00–18:00</p>
+          </address>
+        </section>
+      </div>
+      <div
+        class="border-t border-[#dedbd2] px-5 py-4 text-center text-xs text-[#77776f]"
+      >
+        © 2026 Maison Éloi. Todos los derechos reservados.
+      </div>
+    </footer>
+  </body>
+</html>
