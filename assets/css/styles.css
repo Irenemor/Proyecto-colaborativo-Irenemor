@@ -1,0 +1,62 @@
+
+/* Maison Élise - Estilos compartidos */
+
+:root {
+    --color-cream: #F8F5EF;
+    --color-beige: #D8CBB8;
+    --color-taupe: #A4937E;
+    --color-dark: #242424;
+    --color-white: #FFFFFF;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-cream);
+    color: var(--color-dark);
+    font-family: Arial, sans-serif;
+}
+
+h1, h2, h3, .brand-logo {
+    font-family: Georgia, serif;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button, input, select {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+    outline: 2px solid var(--color-dark);
+    outline-offset: 4px;
+}
+
+footer a:focus-visible {
+    outline-color: var(--color-white);
+}
+
+::selection {
+    background-color: var(--color-beige);
+    color: var(--color-dark);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}

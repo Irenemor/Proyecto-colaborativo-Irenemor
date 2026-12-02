@@ -1,0 +1,404 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Maison Élise | Moda francesa elegante y atemporal</title>
+
+    <meta name="description"
+        content="Descubre Maison Élise, una marca de moda francesa con prendas, calzado y accesorios de estilo elegante y atemporal.">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+<!-- SEO - Datos estructurados de la organización -->
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Maison Élise",
+    "alternateName": "Maison Élise Paris",
+    "description": "Marca ficticia de moda francesa especializada en prendas y accesorios elegantes, modernos y atemporales.",
+    "slogan": "L'élégance au quotidien."
+}
+</script>
+
+</head>
+
+<body class="min-h-screen flex flex-col">
+
+    <!-- NAVBAR COMPARTIDA -->
+    <header class="bg-[#F8F5EF]">
+
+        <!-- Barra promocional -->
+        <div class="bg-[#242424] text-white text-center text-xs py-3 px-4">
+            Descubre nuestra nueva colección
+        </div>
+
+        <!-- Barra principal -->
+        <div class="max-w-7xl mx-auto px-4 py-6 flex flex-wrap items-center justify-between gap-4">
+
+            <!-- Logotipo -->
+            <a href="index.html" class="brand-logo text-center">
+                <span class="block text-2xl tracking-widest">
+                    MAISON ÉLISE
+                </span>
+                <span class="block text-xs tracking-[0.4em] mt-1">
+                    PARIS
+                </span>
+            </a>
+
+            <!-- Buscador -->
+            <form action="catalogo.html" method="get"
+                role="search"
+                class="order-last md:order-none w-full md:flex-1 md:max-w-md flex">
+
+                <input type="search"
+                    name="q"
+                    aria-label="Buscar productos"
+                    placeholder="Buscar productos..."
+                    class="w-full min-w-0 border border-[#A4937E] px-4 py-2 bg-white">
+
+                <button type="submit"
+                    class="bg-[#242424] text-white px-4 py-2">
+                    Buscar
+                </button>
+
+            </form>
+
+            <!-- Cuenta y carrito -->
+            <div class="flex items-center gap-4 text-sm">
+
+                <details class="relative">
+                    <summary class="cursor-pointer">
+                        Mi cuenta
+                    </summary>
+
+                    <div class="absolute right-0 z-10 mt-2 w-48 bg-white border border-[#D8CBB8] p-4 shadow-md">
+                        <p>Área de usuario</p>
+                        <p class="text-xs mt-2">
+                            Disponible próximamente.
+                        </p>
+                    </div>
+                </details>
+
+                <a href="carrito.html" class="hover:underline">
+                    Carrito
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Menú de navegación -->
+        <nav aria-label="Navegación principal"
+            class="border-y border-[#D8CBB8]">
+
+            <ul class="flex flex-wrap justify-center gap-x-6 gap-y-3 px-4 py-4 text-sm">
+
+                <li><a href="index.html" class="hover:underline">Inicio</a></li>
+
+                <li><a href="catalogo.html" class="hover:underline">Catálogo</a></li>
+
+                <li><a href="catalogo.html#calzado" class="hover:underline">Calzado</a></li>
+
+                <li><a href="catalogo.html#camisas" class="hover:underline">Camisas</a></li>
+
+                <li><a href="catalogo.html#pantalones" class="hover:underline">Pantalones</a></li>
+
+                <li><a href="catalogo.html#accesorios" class="hover:underline">Accesorios</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+   
+<!-- CONTENIDO PRINCIPAL -->
+<main class="flex-1">
+
+    <!-- HERO -->
+    <section aria-labelledby="hero-title"
+        class="grid grid-cols-1 lg:grid-cols-2 bg-[#E7DFD1]">
+
+        <!-- Texto de la colección -->
+        <div class="flex flex-col justify-center items-start px-8 py-16 sm:px-16 lg:px-24 lg:py-24">
+
+            <p class="text-xs tracking-[0.3em] uppercase mb-6">
+                Nueva colección · 2026
+            </p>
+
+            <h1 id="hero-title"
+                class="text-5xl sm:text-6xl lg:text-7xl leading-tight">
+                Elegancia<br>
+                sin esfuerzo.
+            </h1>
+
+            <p class="mt-6 text-lg leading-relaxed max-w-md">
+                Descubre prendas atemporales inspiradas
+                en la esencia de París. Diseñadas para
+                acompañarte en cada momento.
+            </p>
+
+            <a href="catalogo.html"
+                class="inline-block mt-8 bg-[#242424] text-white px-8 py-4 hover:bg-[#444444] transition-colors">
+                Descubrir colección
+            </a>
+
+        </div>
+
+        <!-- Imagen de la colección -->
+        <div class="overflow-hidden">
+
+            <img src="assets/images/hero.webp"
+                alt="Selección de prendas de moda de la nueva colección Maison Élise"
+                width="1200"
+                height="800"
+                fetchpriority="high"
+                class="w-full h-full min-h-[300px] lg:min-h-[550px] object-cover">
+
+        </div>
+
+    </section>
+
+    <!-- NUEVOS LANZAMIENTOS -->
+    <section aria-labelledby="nuevos-title"
+        class="max-w-7xl mx-auto px-6 py-16 lg:py-20">
+
+        <div class="text-center mb-10">
+            <p class="text-xs uppercase tracking-[0.3em] mb-3">
+                Descubre la colección
+            </p>
+
+            <h2 id="nuevos-title" class="text-3xl sm:text-4xl">
+                Nuevos lanzamientos
+            </h2>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+
+            <!-- Gabardina -->
+            <article>
+                <a href="producto.html">
+                    <div class="overflow-hidden bg-[#D8CBB8]">
+                        <img src="assets/images/products/gabardina.webp"
+                            alt="Gabardina París"
+                            loading="lazy"
+                            class="w-full aspect-[3/4] object-cover hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <h3 class="mt-4 text-lg">Gabardina París</h3>
+                    <p class="mt-1 text-sm">89,90 €</p>
+                </a>
+            </article>
+
+            <!-- Camisa -->
+            <article>
+                <a href="producto.html">
+                    <div class="overflow-hidden bg-[#D8CBB8]">
+                        <img src="assets/images/products/camisa.webp"
+                            alt="Camisa Éloise"
+                            loading="lazy"
+                            class="w-full aspect-[3/4] object-cover hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <h3 class="mt-4 text-lg">Camisa Éloise</h3>
+                    <p class="mt-1 text-sm">39,90 €</p>
+                </a>
+            </article>
+
+            <!-- Pantalón -->
+            <article>
+                <a href="producto.html">
+                    <div class="overflow-hidden bg-[#D8CBB8]">
+                        <img src="assets/images/products/pantalon.webp"
+                            alt="Pantalón Lyon"
+                            loading="lazy"
+                            class="w-full aspect-[3/4] object-cover hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <h3 class="mt-4 text-lg">Pantalón Lyon</h3>
+                    <p class="mt-1 text-sm">49,90 €</p>
+                </a>
+            </article>
+
+            <!-- Bolso -->
+            <article>
+                <a href="producto.html">
+                    <div class="overflow-hidden bg-[#D8CBB8]">
+                        <img src="assets/images/products/bolso.webp"
+                            alt="Bolso Camille"
+                            loading="lazy"
+                            class="w-full aspect-[3/4] object-cover hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <h3 class="mt-4 text-lg">Bolso Camille</h3>
+                    <p class="mt-1 text-sm">59,90 €</p>
+                </a>
+            </article>
+
+        </div>
+
+        <div class="text-center mt-10">
+            <a href="catalogo.html"
+                class="inline-block border border-[#242424] px-8 py-3 hover:bg-[#242424] hover:text-white transition-colors">
+                Ver toda la colección
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- MÁS VENDIDOS -->
+    <section aria-labelledby="vendidos-title"
+        class="bg-[#E7DFD1] py-16 lg:py-20">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="text-center mb-10">
+                <p class="text-xs uppercase tracking-[0.3em] mb-3">
+                    Los favoritos de nuestras clientas
+                </p>
+
+                <h2 id="vendidos-title" class="text-3xl sm:text-4xl">
+                    Más vendidos
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+
+                <!-- Mocasines -->
+                <article>
+                    <a href="producto.html">
+                        <div class="overflow-hidden bg-[#D8CBB8]">
+                            <img src="assets/images/products/mocasines.webp"
+                                alt="Mocasines Nice"
+                                loading="lazy"
+                                class="w-full aspect-[3/4] object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <h3 class="mt-4 text-lg">Mocasines Nice</h3>
+                        <p class="mt-1 text-sm">69,90 €</p>
+                    </a>
+                </article>
+
+                <!-- Jersey -->
+                <article>
+                    <a href="producto.html">
+                        <div class="overflow-hidden bg-[#D8CBB8]">
+                            <img src="assets/images/products/jersey.webp"
+                                alt="Jersey Amélie"
+                                loading="lazy"
+                                class="w-full aspect-[3/4] object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <h3 class="mt-4 text-lg">Jersey Amélie</h3>
+                        <p class="mt-1 text-sm">45,90 €</p>
+                    </a>
+                </article>
+
+                <!-- Blazer -->
+                <article>
+                    <a href="producto.html">
+                        <div class="overflow-hidden bg-[#D8CBB8]">
+                            <img src="assets/images/products/blazer.webp"
+                                alt="Blazer Saint-Germain"
+                                loading="lazy"
+                                class="w-full aspect-[3/4] object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <h3 class="mt-4 text-lg">Blazer Saint-Germain</h3>
+                        <p class="mt-1 text-sm">79,90 €</p>
+                    </a>
+                </article>
+
+                <!-- Pañuelo -->
+                <article>
+                    <a href="producto.html">
+                        <div class="overflow-hidden bg-[#D8CBB8]">
+                            <img src="assets/images/products/panuelo.webp"
+                                alt="Pañuelo Riviera"
+                                loading="lazy"
+                                class="w-full aspect-[3/4] object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <h3 class="mt-4 text-lg">Pañuelo Riviera</h3>
+                        <p class="mt-1 text-sm">24,90 €</p>
+                    </a>
+                </article>
+
+            </div>
+
+            <div class="text-center mt-10">
+                <a href="catalogo.html"
+                    class="inline-block bg-[#242424] text-white px-8 py-3 hover:bg-[#444444] transition-colors">
+                    Explorar catálogo
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+    <!-- FOOTER COMPARTIDO -->
+    <footer class="bg-[#242424] text-white">
+
+        <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+
+            <!-- Categorías -->
+            <section>
+                <h2 class="text-xl mb-4">Categorías</h2>
+
+                <ul class="space-y-3 text-sm text-[#D8CBB8]">
+                    <li><a href="catalogo.html#calzado" class="hover:underline">Calzado</a></li>
+                    <li><a href="catalogo.html#camisas" class="hover:underline">Camisas</a></li>
+                    <li><a href="catalogo.html#pantalones" class="hover:underline">Pantalones</a></li>
+                    <li><a href="catalogo.html#accesorios" class="hover:underline">Accesorios</a></li>
+                </ul>
+            </section>
+
+            <!-- Información legal -->
+            <section>
+                <h2 class="text-xl mb-4">Información legal</h2>
+
+                <div class="space-y-3 text-sm text-[#D8CBB8]">
+
+                    <details>
+                        <summary class="cursor-pointer">Términos y condiciones</summary>
+                        <p class="mt-2">Tienda ficticia creada como proyecto educativo.</p>
+                    </details>
+
+                    <details>
+                        <summary class="cursor-pointer">Política de privacidad</summary>
+                        <p class="mt-2">Este prototipo no procesa compras ni datos personales reales.</p>
+                    </details>
+
+                    <details>
+                        <summary class="cursor-pointer">Sobre la marca</summary>
+                        <p class="mt-2">Maison Élise representa la elegancia y el estilo atemporal de la moda francesa.</p>
+                    </details>
+
+                </div>
+            </section>
+
+            <!-- Contacto -->
+            <section>
+                <h2 class="text-xl mb-4">Contacto</h2>
+
+                <address class="not-italic text-sm text-[#D8CBB8] space-y-3">
+                    <p>Atención al cliente</p>
+                    <p>París, Francia</p>
+                    <p>Proyecto educativo de demostración</p>
+                </address>
+            </section>
+
+        </div>
+
+        <div class="border-t border-[#A4937E] py-5 px-4 text-center text-xs text-[#D8CBB8]">
+            © 2026 Maison Élise. Todos los derechos reservados.
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
