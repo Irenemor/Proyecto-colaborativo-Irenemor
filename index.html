@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Maison Élise | Moda francesa elegante y atemporal</title>
+
+    <meta name="description"
+        content="Descubre Maison Élise, una marca de moda francesa con prendas, calzado y accesorios de estilo elegante y atemporal.">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body class="min-h-screen flex flex-col">
+
+    <!-- NAVBAR COMPARTIDA -->
+    <header class="bg-[#F8F5EF]">
+
+        <!-- Barra promocional -->
+        <div class="bg-[#242424] text-white text-center text-xs py-3 px-4">
+            Descubre nuestra nueva colección
+        </div>
+
+        <!-- Barra principal -->
+        <div class="max-w-7xl mx-auto px-4 py-6 flex flex-wrap items-center justify-between gap-4">
+
+            <!-- Logotipo -->
+            <a href="index.html" class="brand-logo text-center">
+                <span class="block text-2xl tracking-widest">
+                    MAISON ÉLISE
+                </span>
+                <span class="block text-xs tracking-[0.4em] mt-1">
+                    PARIS
+                </span>
+            </a>
+
+            <!-- Buscador -->
+            <form action="catalogo.html" method="get"
+                role="search"
+                class="order-last md:order-none w-full md:flex-1 md:max-w-md flex">
+
+                <input type="search"
+                    name="q"
+                    aria-label="Buscar productos"
+                    placeholder="Buscar productos..."
+                    class="w-full min-w-0 border border-[#A4937E] px-4 py-2 bg-white">
+
+                <button type="submit"
+                    class="bg-[#242424] text-white px-4 py-2">
+                    Buscar
+                </button>
+
+            </form>
+
+            <!-- Cuenta y carrito -->
+            <div class="flex items-center gap-4 text-sm">
+
+                <details class="relative">
+                    <summary class="cursor-pointer">
+                        Mi cuenta
+                    </summary>
+
+                    <div class="absolute right-0 z-10 mt-2 w-48 bg-white border border-[#D8CBB8] p-4 shadow-md">
+                        <p>Área de usuario</p>
+                        <p class="text-xs mt-2">
+                            Disponible próximamente.
+                        </p>
+                    </div>
+                </details>
+
+                <a href="carrito.html" class="hover:underline">
+                    Carrito
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Menú de navegación -->
+        <nav aria-label="Navegación principal"
+            class="border-y border-[#D8CBB8]">
+
+            <ul class="flex flex-wrap justify-center gap-x-6 gap-y-3 px-4 py-4 text-sm">
+
+                <li><a href="index.html" class="hover:underline">Inicio</a></li>
+
+                <li><a href="catalogo.html" class="hover:underline">Catálogo</a></li>
+
+                <li><a href="catalogo.html#calzado" class="hover:underline">Calzado</a></li>
+
+                <li><a href="catalogo.html#camisas" class="hover:underline">Camisas</a></li>
+
+                <li><a href="catalogo.html#pantalones" class="hover:underline">Pantalones</a></li>
+
+                <li><a href="catalogo.html#accesorios" class="hover:underline">Accesorios</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="flex-1">
+
+        <section class="max-w-7xl mx-auto px-6 py-20 text-center">
+
+            <h1 class="text-4xl md:text-5xl">
+                Bienvenida a Maison Élise
+            </h1>
+
+            <p class="mt-4 text-lg">
+                Descubre la esencia de la moda parisina.
+            </p>
+
+            <a href="catalogo.html"
+                class="inline-block mt-8 bg-[#242424] text-white px-8 py-3 hover:bg-[#444444]">
+                Descubrir colección
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER COMPARTIDO -->
+    <footer class="bg-[#242424] text-white">
+
+        <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+
+            <!-- Categorías -->
+            <section>
+                <h2 class="text-xl mb-4">Categorías</h2>
+
+                <ul class="space-y-3 text-sm text-[#D8CBB8]">
+                    <li><a href="catalogo.html#calzado" class="hover:underline">Calzado</a></li>
+                    <li><a href="catalogo.html#camisas" class="hover:underline">Camisas</a></li>
+                    <li><a href="catalogo.html#pantalones" class="hover:underline">Pantalones</a></li>
+                    <li><a href="catalogo.html#accesorios" class="hover:underline">Accesorios</a></li>
+                </ul>
+            </section>
+
+            <!-- Información legal -->
+            <section>
+                <h2 class="text-xl mb-4">Información legal</h2>
+
+                <div class="space-y-3 text-sm text-[#D8CBB8]">
+
+                    <details>
+                        <summary class="cursor-pointer">Términos y condiciones</summary>
+                        <p class="mt-2">Tienda ficticia creada como proyecto educativo.</p>
+                    </details>
+
+                    <details>
+                        <summary class="cursor-pointer">Política de privacidad</summary>
+                        <p class="mt-2">Este prototipo no procesa compras ni datos personales reales.</p>
+                    </details>
+
+                    <details>
+                        <summary class="cursor-pointer">Sobre la marca</summary>
+                        <p class="mt-2">Maison Élise representa la elegancia y el estilo atemporal de la moda francesa.</p>
+                    </details>
+
+                </div>
+            </section>
+
+            <!-- Contacto -->
+            <section>
+                <h2 class="text-xl mb-4">Contacto</h2>
+
+                <address class="not-italic text-sm text-[#D8CBB8] space-y-3">
+                    <p>Atención al cliente</p>
+                    <p>París, Francia</p>
+                    <p>Proyecto educativo de demostración</p>
+                </address>
+            </section>
+
+        </div>
+
+        <div class="border-t border-[#A4937E] py-5 px-4 text-center text-xs text-[#D8CBB8]">
+            © 2026 Maison Élise. Todos los derechos reservados.
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
