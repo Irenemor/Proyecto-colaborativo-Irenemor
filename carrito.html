@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Revisa tu carrito de Maison Éloi: prendas francesas seleccionadas, tallas, cantidades y resumen de compra en euros."
+    />
+    <meta name="theme-color" content="#f7f5f0" />
+    <title>Tu carrito | Maison Éloi</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="min-h-screen bg-[#f7f5f0] font-sans text-[#252722] antialiased">
+    <header class="border-b border-[#e7e3da] bg-[#f7f5f0]">
+      <nav
+        aria-label="Navegación principal"
+        class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-6 gap-y-4 px-5 py-5 sm:px-8 lg:px-12"
+      >
+        <a
+          href="index.html"
+          class="text-xl font-semibold tracking-[0.2em]"
+          aria-label="Maison Éloi, inicio"
+          >MAISON ÉLOI</a
+        >
+        <form
+          action="catalogo.html"
+          method="get"
+          role="search"
+          class="order-3 flex w-full items-center border-b border-[#bcb9ae] py-2 sm:order-none sm:mx-auto sm:w-64"
+        >
+          <label for="site-search" class="sr-only">Buscar en la tienda</label>
+          <input
+            id="site-search"
+            name="q"
+            type="search"
+            placeholder="Buscar prendas…"
+            class="min-w-0 flex-1 bg-transparent text-sm outline-none placeholder:text-[#77776f]"
+          />
+          <button type="submit" aria-label="Buscar" class="px-2 text-lg">
+            ⌕
+          </button>
+        </form>
+        <div class="flex items-center gap-5 text-sm">
+          <a
+            href="index.html"
+            class="hidden transition hover:text-[#77776f] sm:inline"
+            >Inicio</a
+          >
+          <a href="catalogo.html" class="transition hover:text-[#77776f]"
+            >Catálogo</a
+          >
+          <a
+            href="producto.html"
+            class="hidden transition hover:text-[#77776f] md:inline"
+            >Producto</a
+          >
+          <a
+            href="index.html#cuenta"
+            class="hidden transition hover:text-[#77776f] sm:inline"
+            >Mi cuenta</a
+          >
+          <a
+            href="carrito.html"
+            aria-current="page"
+            aria-label="Carrito de compra, 3 productos"
+            class="border-b border-[#252722] pb-1"
+            >Bolsa (3)</a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <main class="mx-auto max-w-7xl px-5 py-12 sm:px-8 sm:py-16 lg:px-12">
+      <div class="mb-9 border-b border-[#dedbd2] pb-7">
+        <p class="mb-3 text-xs uppercase tracking-[0.22em] text-[#77776f]">
+          Selección francesa · Temporada actual
+        </p>
+        <h1 class="text-3xl font-light tracking-tight sm:text-4xl">
+          Tu carrito
+          <span class="ml-2 align-middle text-base font-normal text-[#77776f]"
+            >3 artículos</span
+          >
+        </h1>
+      </div>
+
+      <div
+        class="grid grid-cols-1 items-start gap-10 lg:grid-cols-[minmax(0,1fr)_340px] lg:gap-16"
+      >
+        <section aria-labelledby="products-heading">
+          <h2 id="products-heading" class="sr-only">Productos seleccionados</h2>
+          <div class="divide-y divide-[#dedbd2]">
+            <article
+              class="grid grid-cols-[88px_minmax(0,1fr)] gap-x-4 gap-y-4 py-6 first:pt-0 sm:grid-cols-[112px_minmax(0,1fr)_auto] sm:gap-x-6"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&amp;fit=crop&amp;w=320&amp;q=80"
+                alt="Gabardina beige clásica de corte francés"
+                class="h-28 w-[88px] object-cover sm:h-36 sm:w-28"
+                width="112"
+                height="144"
+              />
+              <div class="min-w-0">
+                <h3 class="font-medium">Gabardina Saint-Germain</h3>
+                <p class="mt-1 text-sm text-[#77776f]">
+                  Referencia: ME-401 · Talla: M
+                </p>
+                <p class="mt-2 text-sm">
+                  80,00 €
+                  <span class="text-[#77776f]">/ unidad, antes de IVA</span>
+                </p>
+                <div class="mt-4 flex flex-wrap items-center gap-x-5 gap-y-3">
+                  <label for="quantity-401" class="sr-only"
+                    >Cantidad de Gabardina Saint-Germain</label
+                  >
+                  <input
+                    id="quantity-401"
+                    type="number"
+                    min="1"
+                    value="1"
+                    inputmode="numeric"
+                    class="w-16 rounded-sm border border-[#c9c6bc] bg-transparent px-2 py-2 text-center text-sm"
+                    aria-label="Cantidad de Gabardina Saint-Germain"
+                  />
+                  <button
+                    type="button"
+                    class="text-sm text-[#77776f] underline underline-offset-4 hover:text-[#252722]"
+                    aria-label="Eliminar Gabardina Saint-Germain del carrito"
+                  >
+                    Eliminar
+                  </button>
+                </div>
+              </div>
+              <p
+                class="col-start-2 row-start-2 text-sm font-medium sm:col-start-3 sm:row-start-1 sm:pt-1 sm:text-right"
+              >
+                80,00 €
+                <span class="font-normal text-[#77776f]">total línea</span>
+              </p>
+            </article>
+
+            <article
+              class="grid grid-cols-[88px_minmax(0,1fr)] gap-x-4 gap-y-4 py-6 sm:grid-cols-[112px_minmax(0,1fr)_auto] sm:gap-x-6"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&amp;fit=crop&amp;w=320&amp;q=80"
+                alt="Camisa blanca de algodón con acabado cuidado"
+                class="h-28 w-[88px] object-cover sm:h-36 sm:w-28"
+                width="112"
+                height="144"
+                loading="lazy"
+              />
+              <div class="min-w-0">
+                <h3 class="font-medium">Camisa en popelina Rivoli</h3>
+                <p class="mt-1 text-sm text-[#77776f]">
+                  Referencia: ME-218 · Talla: S
+                </p>
+                <p class="mt-2 text-sm">
+                  120,00 €
+                  <span class="text-[#77776f]">/ unidad, antes de IVA</span>
+                </p>
+                <div class="mt-4 flex flex-wrap items-center gap-x-5 gap-y-3">
+                  <label for="quantity-218" class="sr-only"
+                    >Cantidad de Camisa en popelina Rivoli</label
+                  >
+                  <input
+                    id="quantity-218"
+                    type="number"
+                    min="1"
+                    value="1"
+                    inputmode="numeric"
+                    class="w-16 rounded-sm border border-[#c9c6bc] bg-transparent px-2 py-2 text-center text-sm"
+                    aria-label="Cantidad de Camisa en popelina Rivoli"
+                  />
+                  <button
+                    type="button"
+                    class="text-sm text-[#77776f] underline underline-offset-4 hover:text-[#252722]"
+                    aria-label="Eliminar Camisa en popelina Rivoli del carrito"
+                  >
+                    Eliminar
+                  </button>
+                </div>
+              </div>
+              <p
+                class="col-start-2 row-start-2 text-sm font-medium sm:col-start-3 sm:row-start-1 sm:pt-1 sm:text-right"
+              >
+                120,00 €
+                <span class="font-normal text-[#77776f]">total línea</span>
+              </p>
+            </article>
+
+            <article
+              class="grid grid-cols-[88px_minmax(0,1fr)] gap-x-4 gap-y-4 py-6 last:pb-0 sm:grid-cols-[112px_minmax(0,1fr)_auto] sm:gap-x-6"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&amp;fit=crop&amp;w=320&amp;q=80"
+                alt="Pantalón azul marino de corte recto"
+                class="h-28 w-[88px] object-cover sm:h-36 sm:w-28"
+                width="112"
+                height="144"
+                loading="lazy"
+              />
+              <div class="min-w-0">
+                <h3 class="font-medium">Pantalón recto Marais</h3>
+                <p class="mt-1 text-sm text-[#77776f]">
+                  Referencia: ME-532 · Talla: 40
+                </p>
+                <p class="mt-2 text-sm">
+                  50,00 €
+                  <span class="text-[#77776f]">/ unidad, antes de IVA</span>
+                </p>
+                <div class="mt-4 flex flex-wrap items-center gap-x-5 gap-y-3">
+                  <label for="quantity-532" class="sr-only"
+                    >Cantidad de Pantalón recto Marais</label
+                  >
+                  <input
+                    id="quantity-532"
+                    type="number"
+                    min="1"
+                    value="2"
+                    inputmode="numeric"
+                    class="w-16 rounded-sm border border-[#c9c6bc] bg-transparent px-2 py-2 text-center text-sm"
+                    aria-label="Cantidad de Pantalón recto Marais"
+                  />
+                  <button
+                    type="button"
+                    class="text-sm text-[#77776f] underline underline-offset-4 hover:text-[#252722]"
+                    aria-label="Eliminar Pantalón recto Marais del carrito"
+                  >
+                    Eliminar
+                  </button>
+                </div>
+              </div>
+              <p
+                class="col-start-2 row-start-2 text-sm font-medium sm:col-start-3 sm:row-start-1 sm:pt-1 sm:text-right"
+              >
+                100,00 €
+                <span class="font-normal text-[#77776f]">total línea</span>
+              </p>
+            </article>
+          </div>
+          <a
+            href="catalogo.html"
+            class="mt-8 inline-block text-sm underline underline-offset-4"
+            >← Continuar explorando</a
+          >
+        </section>
+
+        <section
+          aria-labelledby="summary-heading"
+          class="border border-[#dedbd2] bg-[#fbfaf7] p-6 sm:p-8 lg:sticky lg:top-6"
+        >
+          <h2 id="summary-heading" class="text-xl font-medium">
+            Resumen del pedido
+          </h2>
+          <p class="mt-2 text-sm text-[#77776f]">
+            Importes en euros (€). IVA francés (20 %) desglosado.
+          </p>
+          <dl class="mt-7 space-y-4 text-sm">
+            <div class="flex justify-between gap-4">
+              <dt>Subtotal (sin IVA)</dt>
+              <dd>300,00 €</dd>
+            </div>
+            <div class="flex justify-between gap-4">
+              <dt>IVA (20 %)</dt>
+              <dd>60,00 €</dd>
+            </div>
+            <div
+              class="flex justify-between gap-4 border-t border-[#dedbd2] pt-5 text-base font-semibold"
+            >
+              <dt>Total (IVA incluido)</dt>
+              <dd>360,00 €</dd>
+            </div>
+          </dl>
+          <a
+            href="checkout.html"
+            class="mt-7 flex min-h-12 w-full items-center justify-center bg-[#252722] px-5 py-3 text-sm font-medium tracking-wide text-white transition hover:bg-[#42443d] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#252722]"
+            >Comprar</a
+          >
+          <p class="mt-4 text-center text-xs leading-5 text-[#77776f]">
+            El checkout es una demostración visual. No se procesan pagos.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="mt-16 border-t border-[#dedbd2] bg-[#efede7]">
+      <div
+        class="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-5 py-12 sm:grid-cols-2 sm:px-8 lg:grid-cols-4 lg:px-12"
+      >
+        <div>
+          <a href="index.html" class="text-lg font-semibold tracking-[0.18em]"
+            >MAISON ÉLOI</a
+          >
+          <p class="mt-3 max-w-xs text-sm leading-6 text-[#66665f]">
+            Una mirada contemporánea al vestir francés. Diseñado con calma,
+            pensado para durar.
+          </p>
+        </div>
+        <section aria-labelledby="footer-categories">
+          <h2 id="footer-categories" class="text-sm font-semibold">
+            Categorías
+          </h2>
+          <ul class="mt-4 space-y-3 text-sm text-[#66665f]">
+            <li>
+              <a
+                class="hover:text-[#252722]"
+                href="catalogo.html?categoria=calzado"
+                >Calzado</a
+              >
+            </li>
+            <li>
+              <a
+                class="hover:text-[#252722]"
+                href="catalogo.html?categoria=camisas"
+                >Camisas</a
+              >
+            </li>
+            <li>
+              <a
+                class="hover:text-[#252722]"
+                href="catalogo.html?categoria=pantalones"
+                >Pantalones</a
+              >
+            </li>
+            <li>
+              <a
+                class="hover:text-[#252722]"
+                href="catalogo.html?categoria=accesorios"
+                >Accesorios</a
+              >
+            </li>
+          </ul>
+        </section>
+        <section aria-labelledby="footer-legal">
+          <h2 id="footer-legal" class="text-sm font-semibold">Legal</h2>
+          <ul class="mt-4 space-y-3 text-sm text-[#66665f]">
+            <li>
+              <a class="hover:text-[#252722]" href="index.html#terminos"
+                >Términos y condiciones</a
+              >
+            </li>
+            <li>
+              <a class="hover:text-[#252722]" href="index.html#privacidad"
+                >Política de privacidad</a
+              >
+            </li>
+            <li>
+              <a class="hover:text-[#252722]" href="index.html#marca"
+                >Sobre la marca</a
+              >
+            </li>
+          </ul>
+        </section>
+        <section aria-labelledby="footer-contact">
+          <h2 id="footer-contact" class="text-sm font-semibold">Contacto</h2>
+          <address
+            class="mt-4 space-y-3 text-sm not-italic leading-6 text-[#66665f]"
+          >
+            <p>
+              <a
+                class="hover:text-[#252722]"
+                href="mailto:bonjour@maisoneloi.fr"
+                >bonjour@maisoneloi.fr</a
+              >
+            </p>
+            <p>París, Francia</p>
+            <p>Lunes a viernes · 9:00–18:00</p>
+          </address>
+        </section>
+      </div>
+      <div
+        class="border-t border-[#dedbd2] px-5 py-4 text-center text-xs text-[#77776f]"
+      >
+        © 2026 Maison Éloi. Todos los derechos reservados.
+      </div>
+    </footer>
+  </body>
+</html>
