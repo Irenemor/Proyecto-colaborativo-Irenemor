@@ -1,0 +1,567 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <title>Catálogo de moda femenina | Maison Élise</title>
+
+   <meta name="description"
+    content="Descubre el catálogo de Maison Élise: prendas, calzado y accesorios de moda francesa con un estilo elegante, moderno y atemporal.">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+
+
+</head>
+
+<body class="min-h-screen flex flex-col">
+
+    <!-- NAVBAR COMPARTIDA -->
+    <header class="bg-[#F8F5EF]">
+
+        <!-- Barra promocional -->
+        <div class="bg-[#242424] text-white text-center text-xs py-3 px-4">
+            Descubre nuestra nueva colección
+        </div>
+
+        <!-- Barra principal -->
+        <div class="max-w-7xl mx-auto px-4 py-6 flex flex-wrap items-center justify-between gap-4">
+
+            <!-- Logotipo -->
+            <a href="index.html" class="brand-logo text-center">
+                <span class="block text-2xl tracking-widest">
+                    MAISON ÉLISE
+                </span>
+                <span class="block text-xs tracking-[0.4em] mt-1">
+                    PARIS
+                </span>
+            </a>
+
+            <!-- Buscador -->
+            <form action="catalogo.html" method="get"
+                role="search"
+                class="order-last md:order-none w-full md:flex-1 md:max-w-md flex">
+
+                <input type="search"
+                    name="q"
+                    aria-label="Buscar productos"
+                    placeholder="Buscar productos..."
+                    class="w-full min-w-0 border border-[#A4937E] px-4 py-2 bg-white">
+
+                <button type="submit"
+                    class="bg-[#242424] text-white px-4 py-2">
+                    Buscar
+                </button>
+
+            </form>
+
+            <!-- Cuenta y carrito -->
+            <div class="flex items-center gap-4 text-sm">
+
+                <details class="relative">
+                    <summary class="cursor-pointer">
+                        Mi cuenta
+                    </summary>
+
+                    <div class="absolute right-0 z-10 mt-2 w-48 bg-white border border-[#D8CBB8] p-4 shadow-md">
+                        <p>Área de usuario</p>
+                        <p class="text-xs mt-2">
+                            Disponible próximamente.
+                        </p>
+                    </div>
+                </details>
+
+                <a href="carrito.html" class="hover:underline">
+                    Carrito
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Menú de navegación -->
+        <nav aria-label="Navegación principal"
+            class="border-y border-[#D8CBB8]">
+
+            <ul class="flex flex-wrap justify-center gap-x-6 gap-y-3 px-4 py-4 text-sm">
+
+                <li><a href="index.html" class="hover:underline">Inicio</a></li>
+
+                <li><a href="catalogo.html" class="hover:underline">Catálogo</a></li>
+
+                <li><a href="catalogo.html#calzado" class="hover:underline">Calzado</a></li>
+
+                <li><a href="catalogo.html#camisas" class="hover:underline">Camisas</a></li>
+
+                <li><a href="catalogo.html#pantalones" class="hover:underline">Pantalones</a></li>
+
+                <li><a href="catalogo.html#accesorios" class="hover:underline">Accesorios</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+   
+<!-- CONTENIDO PRINCIPAL -->
+<main class="flex-1">
+
+    <!-- CABECERA DEL CATÁLOGO -->
+    <section class="bg-[#D8CBB8] py-12 px-6 text-center"
+             aria-labelledby="catalogo-title">
+
+        <p class="uppercase tracking-[0.3em] text-xs mb-4">
+            Maison Élise · Colección 2026
+        </p>
+
+        <h1 id="catalogo-title"
+            class="text-4xl md:text-5xl mb-4">
+            Nuestra colección
+        </h1>
+
+        <p class="max-w-xl mx-auto">
+            Descubre nuestra selección de prendas,
+            calzado y accesorios de estilo elegante
+            y atemporal.
+        </p>
+
+    </section>
+
+   <!-- FILTROS DEL CATÁLOGO -->
+<section class="max-w-7xl mx-auto px-6 py-10"
+         aria-labelledby="filtros-title">
+
+    <h2 id="filtros-title" class="text-2xl mb-6">
+        Filtrar productos
+    </h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+
+        <!-- Filtro por categoría -->
+        <div>
+            <label for="categoria"
+                   class="block text-sm mb-2">
+                Categoría
+            </label>
+
+            <select id="categoria"
+                    name="categoria"
+                    class="w-full border border-[#A4937E] bg-white px-4 py-3">
+
+                <option value="todas">Todas las categorías</option>
+                <option value="calzado">Calzado</option>
+                <option value="camisas">Camisas</option>
+                <option value="pantalones">Pantalones</option>
+                <option value="accesorios">Accesorios</option>
+                <option value="abrigos">Abrigos y chaquetas</option>
+                <option value="jerseys">Jerséis</option>
+
+            </select>
+        </div>
+
+        <!-- Filtro por talla -->
+        <div>
+            <label for="talla"
+                   class="block text-sm mb-2">
+                Talla
+            </label>
+
+            <select id="talla"
+                    name="talla"
+                    class="w-full border border-[#A4937E] bg-white px-4 py-3">
+
+                <option value="todas">Todas las tallas</option>
+                <option value="xs">XS</option>
+                <option value="s">S</option>
+                <option value="m">M</option>
+                <option value="l">L</option>
+                <option value="xl">XL</option>
+                <option value="36">36</option>
+                <option value="37">37</option>
+                <option value="38">38</option>
+                <option value="39">39</option>
+                <option value="40">40</option>
+                <option value="unica">Talla única</option>
+
+            </select>
+        </div>
+
+    </div>
+
+    <div class="border-b border-[#D8CBB8] mt-8"></div>
+
+</section>
+
+    
+<!-- LISTADO DE PRODUCTOS -->
+<section class="max-w-7xl mx-auto px-6 pb-16"
+         aria-labelledby="productos-title">
+
+    <div class="flex justify-between items-center mb-8">
+
+        <h2 id="productos-title" class="text-2xl">
+            Todos los productos
+        </h2>
+
+        <p class="text-sm">20 productos</p>
+
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-6 gap-y-10">
+
+        <!-- PRODUCTO 1 -->
+        <article>
+            <a href="producto.html">
+                <img src="assets/images/products/gabardina.webp"
+                     alt="Gabardina París"
+                     class="w-full aspect-[3/4] object-cover"
+                     loading="lazy">
+
+                <h3 class="mt-4 text-lg">Gabardina París</h3>
+            </a>
+
+            <p class="text-sm mt-1">89,90 €</p>
+        </article>
+
+        <!-- PRODUCTO 2 -->
+        <article>
+            <a href="producto.html">
+                <img src="assets/images/products/camisa.webp"
+                     alt="Camisa Éloise"
+                     class="w-full aspect-[3/4] object-cover"
+                     loading="lazy">
+
+                <h3 class="mt-4 text-lg">Camisa Éloise</h3>
+            </a>
+
+            <p class="text-sm mt-1">39,90 €</p>
+        </article>
+
+        <!-- PRODUCTO 3 -->
+        <article>
+            <a href="producto.html">
+                <img src="assets/images/products/pantalon.webp"
+                     alt="Pantalón Lyon"
+                     class="w-full aspect-[3/4] object-cover"
+                     loading="lazy">
+
+                <h3 class="mt-4 text-lg">Pantalón Lyon</h3>
+            </a>
+
+            <p class="text-sm mt-1">49,90 €</p>
+        </article>
+
+        <!-- PRODUCTO 4 -->
+        <article>
+            <a href="producto.html">
+                <img src="assets/images/products/bolso.webp"
+                     alt="Bolso Camille"
+                     class="w-full aspect-[3/4] object-cover"
+                     loading="lazy">
+
+                <h3 class="mt-4 text-lg">Bolso Camille</h3>
+            </a>
+
+            <p class="text-sm mt-1">59,90 €</p>
+        </article>
+
+        <!-- PRODUCTO 5 -->
+        <article>
+            <a href="producto.html">
+                <img src="assets/images/products/mocasines.webp"
+                     alt="Mocasines Nice"
+                     class="w-full aspect-[3/4] object-cover"
+                     loading="lazy">
+
+                <h3 class="mt-4 text-lg">Mocasines Nice</h3>
+            </a>
+
+            <p class="text-sm mt-1">69,90 €</p>
+        </article>
+
+        <!-- PRODUCTO 6 -->
+        <article>
+            <a href="producto.html">
+                <img src="assets/images/products/jersey.webp"
+                     alt="Jersey Amélie"
+                     class="w-full aspect-[3/4] object-cover"
+                     loading="lazy">
+
+                <h3 class="mt-4 text-lg">Jersey Amélie</h3>
+            </a>
+
+            <p class="text-sm mt-1">45,90 €</p>
+        </article>
+
+        <!-- PRODUCTO 7 -->
+        <article>
+            <a href="producto.html">
+                <img src="assets/images/products/blazer.webp"
+                     alt="Blazer Saint-Germain"
+                     class="w-full aspect-[3/4] object-cover"
+                     loading="lazy">
+
+                <h3 class="mt-4 text-lg">Blazer Saint-Germain</h3>
+            </a>
+
+            <p class="text-sm mt-1">79,90 €</p>
+        </article>
+
+        <!-- PRODUCTO 8 -->
+        <article>
+            <a href="producto.html">
+                <img src="assets/images/products/panuelo.webp"
+                     alt="Pañuelo Riviera"
+                     class="w-full aspect-[3/4] object-cover"
+                     loading="lazy">
+
+                <h3 class="mt-4 text-lg">Pañuelo Riviera</h3>
+            </a>
+
+            <p class="text-sm mt-1">24,90 €</p>
+        </article>
+
+        <!-- PRODUCTO 9 -->
+        <article>
+            <a href="producto.html">
+                <img src="assets/images/products/camisa-juliette.webp"
+                     alt="Camisa Juliette"
+                     class="w-full aspect-[3/4] object-cover"
+                     loading="lazy">
+
+                <h3 class="mt-4 text-lg">Camisa Juliette</h3>
+            </a>
+
+            <p class="text-sm mt-1">45,90 €</p>
+        </article>
+
+        <!-- PRODUCTO 10 -->
+        <article>
+            <a href="producto.html">
+                <img src="assets/images/products/camisa-margot.webp"
+                     alt="Camisa Margot"
+                     class="w-full aspect-[3/4] object-cover"
+                     loading="lazy">
+
+                <h3 class="mt-4 text-lg">Camisa Margot</h3>
+            </a>
+
+            <p class="text-sm mt-1">42,90 €</p>
+        </article>
+
+        <!-- PRODUCTO 11 -->
+        <article>
+            <a href="producto.html">
+                <img src="assets/images/products/camisa-provence.webp"
+                     alt="Camisa Provence"
+                     class="w-full aspect-[3/4] object-cover"
+                     loading="lazy">
+
+                <h3 class="mt-4 text-lg">Camisa Provence</h3>
+            </a>
+
+            <p class="text-sm mt-1">49,90 €</p>
+        </article>
+
+        <!-- PRODUCTO 12 -->
+        <article>
+            <a href="producto.html">
+                <img src="assets/images/products/pantalon-bordeaux.webp"
+                     alt="Pantalón Bordeaux"
+                     class="w-full aspect-[3/4] object-cover"
+                     loading="lazy">
+
+                <h3 class="mt-4 text-lg">Pantalón Bordeaux</h3>
+            </a>
+
+            <p class="text-sm mt-1">59,90 €</p>
+        </article>
+
+        <!-- PRODUCTO 13 -->
+        <article>
+            <a href="producto.html">
+                <img src="assets/images/products/pantalon-cannes.webp"
+                     alt="Pantalón Cannes"
+                     class="w-full aspect-[3/4] object-cover"
+                     loading="lazy">
+
+                <h3 class="mt-4 text-lg">Pantalón Cannes</h3>
+            </a>
+
+            <p class="text-sm mt-1">54,90 €</p>
+        </article>
+
+        <!-- PRODUCTO 14 -->
+        <article>
+            <a href="producto.html">
+                <img src="assets/images/products/pantalon-nantes.webp"
+                     alt="Pantalón Nantes"
+                     class="w-full aspect-[3/4] object-cover"
+                     loading="lazy">
+
+                <h3 class="mt-4 text-lg">Pantalón Nantes</h3>
+            </a>
+
+            <p class="text-sm mt-1">49,90 €</p>
+        </article>
+
+        <!-- PRODUCTO 15 -->
+        <article>
+            <a href="producto.html">
+                <img src="assets/images/products/botines.webp"
+                     alt="Botines Marseille"
+                     class="w-full aspect-[3/4] object-cover"
+                     loading="lazy">
+
+                <h3 class="mt-4 text-lg">Botines Marseille</h3>
+            </a>
+
+            <p class="text-sm mt-1">79,90 €</p>
+        </article>
+
+        <!-- PRODUCTO 16 -->
+        <article>
+            <a href="producto.html">
+                <img src="assets/images/products/zapatillas.webp"
+                     alt="Zapatillas Riviera"
+                     class="w-full aspect-[3/4] object-cover"
+                     loading="lazy">
+
+                <h3 class="mt-4 text-lg">Zapatillas Riviera</h3>
+            </a>
+
+            <p class="text-sm mt-1">64,90 €</p>
+        </article>
+
+        <!-- PRODUCTO 17 -->
+        <article>
+            <a href="producto.html">
+                <img src="assets/images/products/bailarinas.webp"
+                     alt="Bailarinas Versailles"
+                     class="w-full aspect-[3/4] object-cover"
+                     loading="lazy">
+
+                <h3 class="mt-4 text-lg">Bailarinas Versailles</h3>
+            </a>
+
+            <p class="text-sm mt-1">49,90 €</p>
+        </article>
+
+        <!-- PRODUCTO 18 -->
+        <article>
+            <a href="producto.html">
+                <img src="assets/images/products/bolso-madeleine.webp"
+                     alt="Bolso Madeleine"
+                     class="w-full aspect-[3/4] object-cover"
+                     loading="lazy">
+
+                <h3 class="mt-4 text-lg">Bolso Madeleine</h3>
+            </a>
+
+            <p class="text-sm mt-1">69,90 €</p>
+        </article>
+
+        <!-- PRODUCTO 19 -->
+        <article>
+            <a href="producto.html">
+                <img src="assets/images/products/cinturon.webp"
+                     alt="Cinturón Saint-Tropez"
+                     class="w-full aspect-[3/4] object-cover"
+                     loading="lazy">
+
+                <h3 class="mt-4 text-lg">Cinturón Saint-Tropez</h3>
+            </a>
+
+            <p class="text-sm mt-1">29,90 €</p>
+        </article>
+
+        <!-- PRODUCTO 20 -->
+        <article>
+            <a href="producto.html">
+                <img src="assets/images/products/jersey-chloe.webp"
+                     alt="Jersey Chloé"
+                     class="w-full aspect-[3/4] object-cover"
+                     loading="lazy">
+
+                <h3 class="mt-4 text-lg">Jersey Chloé</h3>
+            </a>
+
+            <p class="text-sm mt-1">59,90 €</p>
+        </article>
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+    <!-- FOOTER COMPARTIDO -->
+    <footer class="bg-[#242424] text-white">
+
+        <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+
+            <!-- Categorías -->
+            <section>
+                <h2 class="text-xl mb-4">Categorías</h2>
+
+                <ul class="space-y-3 text-sm text-[#D8CBB8]">
+                    <li><a href="catalogo.html#calzado" class="hover:underline">Calzado</a></li>
+                    <li><a href="catalogo.html#camisas" class="hover:underline">Camisas</a></li>
+                    <li><a href="catalogo.html#pantalones" class="hover:underline">Pantalones</a></li>
+                    <li><a href="catalogo.html#accesorios" class="hover:underline">Accesorios</a></li>
+                </ul>
+            </section>
+
+            <!-- Información legal -->
+            <section>
+                <h2 class="text-xl mb-4">Información legal</h2>
+
+                <div class="space-y-3 text-sm text-[#D8CBB8]">
+
+                    <details>
+                        <summary class="cursor-pointer">Términos y condiciones</summary>
+                        <p class="mt-2">Tienda ficticia creada como proyecto educativo.</p>
+                    </details>
+
+                    <details>
+                        <summary class="cursor-pointer">Política de privacidad</summary>
+                        <p class="mt-2">Este prototipo no procesa compras ni datos personales reales.</p>
+                    </details>
+
+                    <details>
+                        <summary class="cursor-pointer">Sobre la marca</summary>
+                        <p class="mt-2">Maison Élise representa la elegancia y el estilo atemporal de la moda francesa.</p>
+                    </details>
+
+                </div>
+            </section>
+
+            <!-- Contacto -->
+            <section>
+                <h2 class="text-xl mb-4">Contacto</h2>
+
+                <address class="not-italic text-sm text-[#D8CBB8] space-y-3">
+                    <p>Atención al cliente</p>
+                    <p>París, Francia</p>
+                    <p>Proyecto educativo de demostración</p>
+                </address>
+            </section>
+
+        </div>
+
+        <div class="border-t border-[#A4937E] py-5 px-4 text-center text-xs text-[#D8CBB8]">
+            © 2026 Maison Élise. Todos los derechos reservados.
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
