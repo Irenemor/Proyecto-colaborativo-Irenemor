@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <title>Gabardina París | Maison Élise</title>
+
+   <meta name="description"
+    content="Descubre la Gabardina París de Maison Élise, una prenda elegante y atemporal de estilo francés, ideal para tus looks de entretiempo.">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+
+<!-- SEO - Datos estructurados del producto -->
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Gabardina París",
+    "image": "assets/images/products/gabardina.webp",
+    "description": "La Gabardina París es una prenda elegante y atemporal inspirada en el estilo francés. Su diseño de doble botonadura y cinturón ajustable aporta sofisticación y versatilidad a cualquier conjunto.",
+    "sku": "ME-GAB-001",
+    "brand": {
+        "@type": "Brand",
+        "name": "Maison Élise"
+    },
+    "color": "Beige",
+    "material": "Exterior: 65 % algodón y 35 % poliéster. Forro: 100 % poliéster.",
+    "category": "Abrigos y chaquetas",
+    "offers": {
+        "@type": "Offer",
+        "price": "89.90",
+        "priceCurrency": "EUR"
+    }
+}
+</script>
+
+
+</head>
+
+<body class="min-h-screen flex flex-col">
+
+    <!-- NAVBAR COMPARTIDA -->
+    <header class="bg-[#F8F5EF]">
+
+        <!-- Barra promocional -->
+        <div class="bg-[#242424] text-white text-center text-xs py-3 px-4">
+            Descubre nuestra nueva colección
+        </div>
+
+        <!-- Barra principal -->
+        <div class="max-w-7xl mx-auto px-4 py-6 flex flex-wrap items-center justify-between gap-4">
+
+            <!-- Logotipo -->
+            <a href="index.html" class="brand-logo text-center">
+                <span class="block text-2xl tracking-widest">
+                    MAISON ÉLISE
+                </span>
+                <span class="block text-xs tracking-[0.4em] mt-1">
+                    PARIS
+                </span>
+            </a>
+
+            <!-- Buscador -->
+            <form action="catalogo.html" method="get"
+                role="search"
+                class="order-last md:order-none w-full md:flex-1 md:max-w-md flex">
+
+                <input type="search"
+                    name="q"
+                    aria-label="Buscar productos"
+                    placeholder="Buscar productos..."
+                    class="w-full min-w-0 border border-[#A4937E] px-4 py-2 bg-white">
+
+                <button type="submit"
+                    class="bg-[#242424] text-white px-4 py-2">
+                    Buscar
+                </button>
+
+            </form>
+
+            <!-- Cuenta y carrito -->
+            <div class="flex items-center gap-4 text-sm">
+
+                <details class="relative">
+                    <summary class="cursor-pointer">
+                        Mi cuenta
+                    </summary>
+
+                    <div class="absolute right-0 z-10 mt-2 w-48 bg-white border border-[#D8CBB8] p-4 shadow-md">
+                        <p>Área de usuario</p>
+                        <p class="text-xs mt-2">
+                            Disponible próximamente.
+                        </p>
+                    </div>
+                </details>
+
+                <a href="carrito.html" class="hover:underline">
+                    Carrito
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Menú de navegación -->
+        <nav aria-label="Navegación principal"
+            class="border-y border-[#D8CBB8]">
+
+            <ul class="flex flex-wrap justify-center gap-x-6 gap-y-3 px-4 py-4 text-sm">
+
+                <li><a href="index.html" class="hover:underline">Inicio</a></li>
+
+                <li><a href="catalogo.html" class="hover:underline">Catálogo</a></li>
+
+                <li><a href="catalogo.html#calzado" class="hover:underline">Calzado</a></li>
+
+                <li><a href="catalogo.html#camisas" class="hover:underline">Camisas</a></li>
+
+                <li><a href="catalogo.html#pantalones" class="hover:underline">Pantalones</a></li>
+
+                <li><a href="catalogo.html#accesorios" class="hover:underline">Accesorios</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+   
+<!-- CONTENIDO PRINCIPAL -->
+<main class="flex-1">
+
+    <!-- RUTA DE NAVEGACIÓN -->
+    <nav aria-label="Ruta de navegación"
+         class="max-w-7xl mx-auto px-6 pt-8 text-sm">
+
+        <a href="index.html" class="hover:underline">Inicio</a>
+        <span aria-hidden="true"> / </span>
+        <a href="catalogo.html" class="hover:underline">Catálogo</a>
+        <span aria-hidden="true"> / </span>
+        <span aria-current="page">Gabardina París</span>
+
+    </nav>
+
+    <!-- FICHA DE PRODUCTO -->
+    <section class="max-w-7xl mx-auto px-6 py-10 lg:py-14"
+             aria-labelledby="producto-title">
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-16">
+
+            <!-- IMAGEN DEL PRODUCTO -->
+            <div>
+                <img src="assets/images/products/gabardina.webp"
+                     alt="Gabardina París de color beige con doble botonadura"
+                     class="w-full aspect-[3/4] object-cover">
+            </div>
+
+            <!-- INFORMACIÓN DEL PRODUCTO -->
+            <div>
+
+                <p class="text-xs tracking-[0.25em] uppercase mb-4">
+                    Maison Élise · Paris
+                </p>
+
+                <h1 id="producto-title"
+                    class="text-4xl lg:text-5xl mb-3">
+                    Gabardina París
+                </h1>
+
+                <p class="text-sm mb-6">
+                    Ref. ME-GAB-001
+                </p>
+
+                <p class="text-2xl mb-2">
+                    89,90 €
+                </p>
+
+                <p class="text-sm mb-8">
+                    IVA incluido
+                </p>
+
+                <!-- SELECTOR DE TALLA -->
+                <div class="border-t border-[#D8CBB8] pt-6 mb-6">
+
+                    <label for="talla"
+                           class="block text-sm mb-2">
+                        Selecciona tu talla
+                    </label>
+
+                    <select id="talla"
+                            name="talla"
+                            class="w-full border border-[#A4937E] bg-white px-4 py-3">
+
+                        <option value="">Seleccionar talla</option>
+                        <option value="XS">XS</option>
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+
+                    </select>
+
+                </div>
+
+                <!-- SELECTOR DE CANTIDAD -->
+                <div class="mb-6">
+
+                    <label for="cantidad"
+                           class="block text-sm mb-2">
+                        Cantidad
+                    </label>
+
+                    <input type="number"
+                           id="cantidad"
+                           name="cantidad"
+                           min="1"
+                           max="10"
+                           value="1"
+                           class="w-24 border border-[#A4937E] bg-white px-4 py-3">
+
+                </div>
+
+                <!-- ACCESO AL CARRITO -->
+                <a href="carrito.html"
+                   class="block w-full bg-[#242424] text-white text-center py-4 hover:bg-[#A4937E] transition-colors">
+                    Añadir al carrito
+                </a>
+
+                <!-- DESCRIPCIÓN -->
+                <div class="border-t border-[#D8CBB8] mt-10 pt-6">
+
+                    <h2 class="text-2xl mb-4">
+                        Descripción
+                    </h2>
+
+                    <p class="leading-relaxed mb-6">
+                        La Gabardina París es una prenda elegante y
+                        atemporal inspirada en el estilo francés.
+                        Su diseño de doble botonadura y cinturón
+                        ajustable aporta sofisticación y versatilidad
+                        a cualquier conjunto.
+                    </p>
+
+                    <h2 class="text-xl mb-3">
+                        Materiales y cuidados
+                    </h2>
+
+                    <ul class="list-disc pl-5 space-y-2 text-sm mb-6">
+                        <li>Exterior: 65 % algodón y 35 % poliéster.</li>
+                        <li>Forro: 100 % poliéster.</li>
+                        <li>Color beige.</li>
+                        <li>Se recomienda limpieza en seco.</li>
+                    </ul>
+
+                    <h2 class="text-xl mb-3">
+                        Usos recomendados
+                    </h2>
+
+                    <p class="leading-relaxed">
+                        Ideal para los días de entretiempo, jornadas
+                        de oficina, paseos urbanos y ocasiones
+                        informales con un toque elegante.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+    <!-- FOOTER COMPARTIDO -->
+    <footer class="bg-[#242424] text-white">
+
+        <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+
+            <!-- Categorías -->
+            <section>
+                <h2 class="text-xl mb-4">Categorías</h2>
+
+                <ul class="space-y-3 text-sm text-[#D8CBB8]">
+                    <li><a href="catalogo.html#calzado" class="hover:underline">Calzado</a></li>
+                    <li><a href="catalogo.html#camisas" class="hover:underline">Camisas</a></li>
+                    <li><a href="catalogo.html#pantalones" class="hover:underline">Pantalones</a></li>
+                    <li><a href="catalogo.html#accesorios" class="hover:underline">Accesorios</a></li>
+                </ul>
+            </section>
+
+            <!-- Información legal -->
+            <section>
+                <h2 class="text-xl mb-4">Información legal</h2>
+
+                <div class="space-y-3 text-sm text-[#D8CBB8]">
+
+                    <details>
+                        <summary class="cursor-pointer">Términos y condiciones</summary>
+                        <p class="mt-2">Tienda ficticia creada como proyecto educativo.</p>
+                    </details>
+
+                    <details>
+                        <summary class="cursor-pointer">Política de privacidad</summary>
+                        <p class="mt-2">Este prototipo no procesa compras ni datos personales reales.</p>
+                    </details>
+
+                    <details>
+                        <summary class="cursor-pointer">Sobre la marca</summary>
+                        <p class="mt-2">Maison Élise representa la elegancia y el estilo atemporal de la moda francesa.</p>
+                    </details>
+
+                </div>
+            </section>
+
+            <!-- Contacto -->
+            <section>
+                <h2 class="text-xl mb-4">Contacto</h2>
+
+                <address class="not-italic text-sm text-[#D8CBB8] space-y-3">
+                    <p>Atención al cliente</p>
+                    <p>París, Francia</p>
+                    <p>Proyecto educativo de demostración</p>
+                </address>
+            </section>
+
+        </div>
+
+        <div class="border-t border-[#A4937E] py-5 px-4 text-center text-xs text-[#D8CBB8]">
+            © 2026 Maison Élise. Todos los derechos reservados.
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
